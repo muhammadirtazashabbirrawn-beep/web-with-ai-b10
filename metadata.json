@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Legal Services Platform",
+  "description": "A secure, professional, and comprehensive legal services website for Pakistan, featuring practice areas, lawyer booking, a legal resource library, and an AI legal informational assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
